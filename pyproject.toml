@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "blockage-analyzer"
+version = "1.0.0"
+description = "Deterministic bottleneck detection and root cause resolution system"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["analyzer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
